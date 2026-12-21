@@ -114,7 +114,11 @@ Core tools used to generate the frozen dataset include `fastp` (v1.4.0), `bwa-me
 
 ## Data Availability & Citation
 
-* **Raw Sequencing Reads:** Newly generated Iranian whole-genome sequencing reads are deposited under BioProject `[PRJEBXXXXX / PRJNAXXXXXX]`. Public Mediterranean and outgroup run/BioSample accessions are listed in Supplementary Table S1.
+* **Raw Sequencing Reads (NCBI SRA / ENA):**
+  * Newly generated panel (100 Iranian IOGBM accessions + 2 Greek comparators, `Manaki` and `Amigdalolia`; *n* = 102): BioProject **[`PRJNA1542630`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1542630)**
+  * Four commercial Iranian cultivars (`Mari`, `Shenge`, `Zard`, `Dezful`): BioProject **[`PRJNA1542632`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1542632)**
+  * Public Mediterranean and *O. e. subsp. cuspidata* comparative cohorts: BioProjects **[`PRJNA556567`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA556567)**, **[`PRJEB35540`](https://www.ebi.ac.uk/ena/browser/view/PRJEB35540)**, and **[`PRJNA782823`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA782823)** (individual Run and BioSample accessions in Supplementary Table S1).
+* **Organelle Reference (`Farga` OE9):** Chloroplast [`LR743800.1`](https://www.ncbi.nlm.nih.gov/nuccore/LR743800.1) and mitogenome [`LR743801.1`](https://www.ncbi.nlm.nih.gov/nuccore/LR743801.1).
 * **License:** Code and scripts are released under the [MIT License](LICENSE).
 
 If you use these data or scripts in your work, please cite:
@@ -122,7 +126,7 @@ If you use these data or scripts in your work, please cite:
 ```bibtex
 @article{Pakdel2026OliveOrganelle,
   title   = {Comparative Organelle Genomics of Iranian and Mediterranean Olive Accessions},
-  author  = {Pakdel, M. H. and Collaborators},
+  author  = {Pakdel, Mohammad Hossein and Shariati, Vahid and Asadi, AliAkbar and Abbasi, Shahsanam and Karamatlou, Issa and Zeng, Yanfei and Tavakol, Elahe and Jianguo, Zhang and Hosseini Mazinani, Mehdi},
   journal = {Manuscript in preparation},
   year    = {2026},
   url     = {[https://github.com/mhpakdel96/olive-organelle-genomics](https://github.com/mhpakdel96/olive-organelle-genomics)}
