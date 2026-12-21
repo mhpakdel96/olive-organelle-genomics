@@ -1,0 +1,23 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+DATASET_LABEL	CP_Lineage
+COLOR	#1b9e77
+LEGEND_TITLE	Plastome Lineage
+LEGEND_SHAPES	1	1	1	1	1
+LEGEND_COLORS	#1b9e77	#d95f02	#7570b3	#e7298a	#666666
+LEGEND_LABELS	E1	E2	E3	guanchica/maroccana-like	cuspidata
+DATA
+CP_H01	#1b9e77	E1
+CP_H02	#d95f02	E2
+CP_H03	#7570b3	E3
+CP_H04	#d95f02	E2
+CP_H05	#1b9e77	E1
+CP_H06	#7570b3	E3
+CP_H07	#d95f02	E2
+CP_H08	#7570b3	E3
+CP_H09	#d95f02	E2
+CP_H10	#e7298a	guanchica/maroccana-like
+CP_H11	#e7298a	guanchica/maroccana-like
+CP_H12	#666666	cuspidata
+CP_H13	#666666	cuspidata
+CP_H14	#666666	cuspidata

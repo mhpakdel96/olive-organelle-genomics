@@ -1,0 +1,217 @@
+Sample_ID	Cultivar_or_Name	Group_Final	Taxon_Subspecies	Country	Province_Final	Locality_Final	Locality_Flag	BioProject	BioSample_Final	SRA_Run_Accessions	Dataset_Source	Latitude	Longitude	Notes
+EU1	Wild 07	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Morocco	Morocco	Morocco	NA	PRJNA556567	SAMN12360315	SRR9860491	International_SRA	31.7917	-7.0926	
+EU2	Myrtolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA556567	SAMN12360323	SRR9860492	International_SRA	39.0742	21.8243	
+EU3	Klon-14-1812	Mediterranean_Cultivated	Olea europaea subsp. europaea	Albania	Albania	Albania	NA	PRJNA556567	SAMN12360324	SRR9860493	International_SRA	41.1533	20.1683	
+EU4	Barri	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360325	SRR9860494	International_SRA	34.8021	38.9968	
+EU5	Grappolo	Mediterranean_Cultivated	Olea europaea subsp. europaea	Italy	Italy	Italy	NA	PRJNA556567	SAMN12360326	SRR9860495	International_SRA	41.8719	12.5674	
+EU6	Wild 11	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360319	SRR9860496	International_SRA	40.4637	-3.7492	
+EU7	Wild 09	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Albania	Albania	Albania	NA	PRJNA556567	SAMN12360320	SRR9860497	International_SRA	41.1533	20.1683	
+EU8	Wild 08	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Morocco	Morocco	Morocco	NA	PRJNA556567	SAMN12360321	SRR9860498	International_SRA	31.7917	-7.0926	
+EU9	Mari	Iranian	Olea europaea subsp. europaea	Iran	Not recorded	Not recorded	Cultivar/Genotype_name	PRJNA556567	SAMN12360322	SRR9860499	International_SRA	NA	NA	Province not recorded in SRA; excluded from within-Iran province tests
+EU10	Lianolia Kerkyras	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA556567	SAMN12360347	SRR9860500	International_SRA	39.0742	21.8243	
+EU11	Pinonera	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360348	SRR9860501	International_SRA	40.4637	-3.7492	
+EU12	Mavreya	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA556567	SAMN12360327	SRR9860502	International_SRA	39.0742	21.8243	
+EU13	Wild 04	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360328	SRR9860503	International_SRA	40.4637	-3.7492	
+EU14	Royal	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360359	SRR9860504	International_SRA	40.4637	-3.7492	
+EU15	Wild03	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360355	SRR9860505	International_SRA	40.4637	-3.7492	
+EU16	Llumeta	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360341	SRR9860506	International_SRA	40.4637	-3.7492	
+EU17	Barnea	Mediterranean_Cultivated	Olea europaea subsp. europaea	Israel	Israel	Israel	NA	PRJNA556567	SAMN12360342	SRR9860507	International_SRA	31.0461	34.8516	
+EU18	Majhol-1013	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12179958	SRR9860508	International_SRA	34.8021	38.9968	
+EU19	Mastoidis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA556567	SAMN12360310	SRR9860509	International_SRA	39.0742	21.8243	
+EU20	Abbadi Abou Gabra-842	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360311	SRR9860510	International_SRA	34.8021	38.9968	
+EU21	Fishomi	Iranian	Olea europaea subsp. europaea	Iran	Not recorded	Not recorded	Cultivar/Genotype_name	PRJNA556567	SAMN12360312	SRR9860511	International_SRA	NA	NA	Province not recorded in SRA; excluded from within-Iran province tests
+EU22	Abou Satl Mohazam	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360313	SRR9860512	International_SRA	34.8021	38.9968	
+EU23	Wild 06	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360314	SRR9860513	International_SRA	40.4637	-3.7492	
+EU24	Forastera de Tortosa	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360340	SRR9860514	International_SRA	40.4637	-3.7492	
+EU25	Wild 05	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360316	SRR9860515	International_SRA	40.4637	-3.7492	
+EU26	Dokkar	Mediterranean_Cultivated	Olea europaea subsp. europaea	Tunisia	Tunisia	Tunisia	NA	PRJNA556567	SAMN12360317	SRR9860516	International_SRA	33.8869	9.5375	Sampled from WOGB Cordoba collection (Spain); Tunisian cultivar cv. Dokkar
+EU27	Jabali	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360318	SRR9860517	International_SRA	34.8021	38.9968	
+EU28	Majhol-152	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360345	SRR9860518	International_SRA	34.8021	38.9968	
+EU29	Picudo	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360330	SRR9860519	International_SRA	40.4637	-3.7492	
+EU30	Maarri	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360329	SRR9860520	International_SRA	34.8021	38.9968	
+EU31	Temprano	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360332	SRR9860521	International_SRA	40.4637	-3.7492	
+EU32	Menya	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360331	SRR9860522	International_SRA	40.4637	-3.7492	
+EU33	Koroneiki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA556567	SAMN12360334	SRR9860523	International_SRA	39.0742	21.8243	
+EU34	Manzanilla de Sevilla	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360333	SRR9860524	International_SRA	40.4637	-3.7492	
+EU35	Uslu	Mediterranean_Cultivated	Olea europaea subsp. europaea	Turkey	Turkey	Turkey	NA	PRJNA556567	SAMN12360336	SRR9860525	International_SRA	38.9637	35.2433	
+EU36	Lechin de Sevilla	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360335	SRR9860526	International_SRA	40.4637	-3.7492	
+EU37	Ocal	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360338	SRR9860527	International_SRA	40.4637	-3.7492	
+EU38	Abou Kanani	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360337	SRR9860528	International_SRA	34.8021	38.9968	
+EU39	Verdial de Velez-Malaga-1	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360344	SRR9860529	International_SRA	40.4637	-3.7492	
+EU40	Arbequina	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360356	SRR9860530	International_SRA	40.4637	-3.7492	
+EU41	Chemlal de Kabylie	Mediterranean_Cultivated	Olea europaea subsp. europaea	Algeria	Algeria	Algeria	NA	PRJNA556567	SAMN12360343	SRR9860531	International_SRA	28.0339	1.6596	
+EU42	Wild02	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360354	SRR9860532	International_SRA	40.4637	-3.7492	
+EU43	Wild01	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Croatia	Croatia	Croatia	NA	PRJNA556567	SAMN12360353	SRR9860533	International_SRA	45.1	15.2	
+EU44	Leccino	Mediterranean_Cultivated	Olea europaea subsp. europaea	Italy	Italy	Italy	NA	PRJNA556567	SAMN12360352	SRR9860534	International_SRA	41.8719	12.5674	
+EU45	Manzanillera de Huercal Overa	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360351	SRR9860535	International_SRA	40.4637	-3.7492	
+EU46	Hojiblanca	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360350	SRR9860536	International_SRA	40.4637	-3.7492	
+EU47	Kalamon	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA556567	SAMN12360349	SRR9860537	International_SRA	39.0742	21.8243	
+EU49	Zarza	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360339	SRR9860539	International_SRA	40.4637	-3.7492	
+EU50	Morrut	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360346	SRR9860540	International_SRA	40.4637	-3.7492	
+EU51	Frantoio	Mediterranean_Cultivated	Olea europaea subsp. europaea	Italy	Italy	Italy	NA	PRJNA556567	SAMN12360357	SRR9860541	International_SRA	41.8719	12.5674	
+EU54	Picual	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360358	SRR10075694	International_SRA	40.4637	-3.7492	
+EU57	Frantoio 2	Mediterranean_Cultivated	Olea europaea subsp. europaea	Italy	Italy	Italy	NA	PRJEB35540	SAMEA6262636	ERR3698231	International_SRA	41.8719	12.5674	
+EU58	Koroneiki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJEB35540	SAMEA6262635	ERR3698230	International_SRA	39.0742	21.8243	
+EU59	Chemlal de Kabilye	Mediterranean_Cultivated	Olea europaea subsp. europaea	Algeria	Algeria	Algeria	NA	PRJEB35540	SAMEA6262634	ERR3698229	International_SRA	28.0339	1.6596	
+EU60	Megaritiki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJEB35540	SAMEA6262633	ERR3698228	International_SRA	39.0742	21.8243	
+EU61	Lechin de Granada	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJEB35540	SAMEA6249004	ERR3686585;ERR3686586;ERR3686587;ERR3686588	International_SRA	40.4637	-3.7492	
+EU62	Pechon	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJEB35540	SAMEA6249005	ERR3686581;ERR3686582;ERR3686583;ERR3686584	International_SRA	40.4637	-3.7492	Olea europaea var. sylvestris (wild oleaster, Spain)
+EU63	Cuspidata	Outgroup_Cuspidata	Olea europaea subsp. cuspidata	Réunion	Réunion	Réunion	NA	PRJEB35540	SAMEA6249006	ERR3686573;ERR3686574;ERR3686575;ERR3686576;ERR3686577;ERR3686578;ERR3686579;ERR3686580	International_SRA	-21.1151	55.5364	O. e. subsp. cuspidata from Réunion (SAMEA6249006)
+EU64	Lechin_Sevilla	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJEB35540	SAMEA6249003	ERR3686565;ERR3686566;ERR3686567;ERR3686568;ERR3686569;ERR3686570;ERR3686571;ERR3686572	International_SRA	40.4637	-3.7492	
+EU65	Lechin_Sevilla	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJEB35540	SAMEA6249002	ERR3686557;ERR3686558;ERR3686559;ERR3686560;ERR3686561;ERR3686562;ERR3686563;ERR3686564	International_SRA	40.4637	-3.7492	
+EU66	Picual	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJEB35540	SAMEA6247320	ERR3685186;ERR3685187;ERR3685188;ERR3685189	International_SRA	40.4637	-3.7492	
+EU67	Sorani	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJEB35540	SAMEA6247319	ERR3685182;ERR3685183;ERR3685184;ERR3685185	International_SRA	34.8021	38.9968	
+EU68	Beladi	Mediterranean_Cultivated	Olea europaea subsp. europaea	Lebanon	Lebanon	Lebanon	NA	PRJEB35540	SAMEA6247318	ERR3685178;ERR3685179;ERR3685180;ERR3685181	International_SRA	33.8547	35.8623	
+EU69	Arbequina	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJEB35540	SAMEA6247317	ERR3685174;ERR3685175;ERR3685176;ERR3685177	International_SRA	40.4637	-3.7492	
+EU70	Gaidourelia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401904	SRR17024154	International_SRA	39.0742	21.8243	
+EU71	Myrtolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401902	SRR17024156	International_SRA	39.0742	21.8243	
+EU72	Tragolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401900	SRR17024158	International_SRA	39.0742	21.8243	
+EU73	Mavrolia Lefkados	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401933	SRR17024166	International_SRA	39.0742	21.8243	
+EU74	Pierias	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401931	SRR17024168	International_SRA	39.0742	21.8243	
+EU75	Matolia Ilias	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401930	SRR17024169	International_SRA	39.0742	21.8243	
+EU76	Asprolia Lefkados	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401929	SRR17024170	International_SRA	39.0742	21.8243	
+EU77	Rachati	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401919	SRR17024181	International_SRA	39.0742	21.8243	
+EU78	Lianolia Kerkyras	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401916	SRR17024184	International_SRA	39.0742	21.8243	
+EU79	Karydolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401914	SRR17024187	International_SRA	39.0742	21.8243	
+EU80	Kalokairida	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401912	SRR17024189	International_SRA	39.0742	21.8243	
+EU81	Kothreiki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401908	SRR17024193	International_SRA	39.0742	21.8243	
+EU82	Dafnelia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401903	SRR17024155	International_SRA	39.0742	21.8243	
+EU83	Thiaki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401901	SRR17024157	International_SRA	39.0742	21.8243	
+EU84	Olea cuspidata	Outgroup_Cuspidata	Olea europaea subsp. cuspidata	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401939	SRR17024159	International_SRA	39.0742	21.8243	Registered in Greece; likely germplasm collection sample, not native origin
+EU85	Throuba Naxou	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401938	SRR17024160	International_SRA	39.0742	21.8243	
+EU86	Asprolia Alexandroupolis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401935	SRR17024163	International_SRA	39.0742	21.8243	
+EU87	Makris	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401934	SRR17024165	International_SRA	39.0742	21.8243	
+EU88	Mavrelia Serron	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401927	SRR17024172	International_SRA	39.0742	21.8243	
+EU89	Lefkolia Serron	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401926	SRR17024173	International_SRA	39.0742	21.8243	
+EU90	Throubolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401898	SRR17024175	International_SRA	39.0742	21.8243	
+EU91	Throumpa Thasou	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401924	SRR17024176	International_SRA	39.0742	21.8243	
+EU92	Galatistas Ag. Orous	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401923	SRR17024177	International_SRA	39.0742	21.8243	
+EU93	Valanolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401897	SRR17024186	International_SRA	39.0742	21.8243	
+EU94	Amygdalolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401910	SRR17024191	International_SRA	39.0742	21.8243	
+EU95	Kolybada	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401909	SRR17024192	International_SRA	39.0742	21.8243	
+EU96	Strogylolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401896	SRR17024197	International_SRA	39.0742	21.8243	
+EU97	Picual	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA782823	SAMN23401937	SRR17024161	International_SRA	40.4637	-3.7492	
+EU98	Arbequina	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401936	SRR17024162	International_SRA	39.0742	21.8243	
+EU99	Aggouromanakolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401899	SRR17024164	International_SRA	39.0742	21.8243	
+EU100	Ntopia Zakynthou	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401932	SRR17024167	International_SRA	39.0742	21.8243	
+EU101	Petrolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401928	SRR17024171	International_SRA	39.0742	21.8243	
+EU102	Kolyreiki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401925	SRR17024174	International_SRA	39.0742	21.8243	
+EU103	Chrysolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401922	SRR17024178	International_SRA	39.0742	21.8243	Excluded from frozen 215 dataset: high CP missingness (6.09% N) & cuspidata-europaea admixture (40/40 CP diagnostic sites)
+EU104	Chalkidikis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401921	SRR17024179	International_SRA	39.0742	21.8243	
+EU105	Mastoidis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401920	SRR17024180	International_SRA	39.0742	21.8243	
+EU106	Koroneiki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401918	SRR17024182	International_SRA	39.0742	21.8243	
+EU107	Megaritiki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401917	SRR17024183	International_SRA	39.0742	21.8243	
+EU108	Mavrelia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401915	SRR17024185	International_SRA	39.0742	21.8243	
+EU109	Koutsourelia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401913	SRR17024188	International_SRA	39.0742	21.8243	
+EU110	Chondrolia Chalkidikis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401911	SRR17024190	International_SRA	39.0742	21.8243	
+EU111	Vasilikada	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401907	SRR17024194	International_SRA	39.0742	21.8243	
+EU112	Kalamon	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401906	SRR17024195	International_SRA	39.0742	21.8243	
+EU113	Konservolia Amfissis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401905	SRR17024196	International_SRA	39.0742	21.8243	
+EU114	Adramytini	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401895	SRR17024198	International_SRA	39.0742	21.8243	
+IC1	Sepid dasht	Iranian	Olea europaea subsp. europaea	Iran	Lorestan	Sepid dasht	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.4878	48.3558	
+IC2	Chamsangar	Iranian	Olea europaea subsp. europaea	Iran	Lorestan	Chamsangar	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.4878	48.3558	
+IC3	Ketfe goushe	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Ketfe goushe	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	31.3203	48.6693	
+IC4b	Avend	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Avend	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	31.3203	48.6693	
+IC5	Chele nesa'a	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Chele nesa'a	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	31.3203	48.6693	
+IC6a	Mavi 1	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	31.3203	48.6693	
+IC7	Mavi 2	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	31.3203	48.6693	
+IC8	Mavi 3	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	31.3203	48.6693	
+IC9b	Fosoon	Iranian	Olea europaea subsp. europaea	Iran	South Khorasan	Fosoon	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	32.8663	59.2211	
+IC10a	Minoudasht 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC11	Minoudasht 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC12	Livan	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Livan	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC13	Lemesk	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Lemesk	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC14	Uzineh 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC15b	Uzineh 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC16	Uzineh 4	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC17	Uzineh 5	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC18	Nasr abad 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Nasrabad	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC19	Ghazanghaye 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC20	Ghazanghaye 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC21b	Ghazanghaye 6	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC22	Ghazanghaye 7	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC23	Ghazanghaye 8	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC24b	Azadshahr 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC25	Azadshahr 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC26	Azadshahr 5	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC27	Mondan2	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Mondan	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC28	Mondan3	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Mondan	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC29	Delibayar1	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Delibayar	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC30	Delibayar4	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Delibayar	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC31b	Savari	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Savari	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC32a	PoleBreemk5	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	PoleBreemk	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC33	TangeTamoradik6	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Tangtamoradi	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC34a	TangTamoradi114493	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Tangtamoradi	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	30.6509	51.6053	
+IC36	Kheirak-jonoobi	Iranian	Olea europaea subsp. europaea	Iran	Bushehr	Kheirak-jonoobi	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	28.9234	50.8203	
+IC37	Deh-Sefid8	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Deh-Sefid	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC38	Dalahoo	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dalahoo	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC39	Banavareh7	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Banavareh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC40	Deh-Sefid3	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Deh-Sefid	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC41	Banavareh6	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Banavareh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC42	Dasht-e-Direh1	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dasht-e-Direh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC43	Dasht-e-Direh2	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dasht-e-Direh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC44	Gilan-e-Gharb	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Gilan-e-Gharb	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	34.3142	47.065	
+IC49a	T1	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC50b	T2	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC51	T4	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC52	T5	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC53	T6	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC54	T7	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC56b	T8	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC58a	T10	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC59a	T12	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC60	T14	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC61	T15	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC62	T16	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC63	T17	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC64	T18	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC65	T19	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC66b	T20	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC67a	T21	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC68a	T23	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC69b	T24	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	36.95	48.95	
+IC70	Amigdalolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	Iran_Olive_WGS	Pending_submission		Iran_Project	39.0742	21.8243	
+IC71b	Tabas	Iranian	Olea europaea subsp. europaea	Iran	Yazd	Tabas	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	31.8974	54.3569	
+IC72	Bansarv3	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC73a	Bansarv2	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC74	Bansarv1	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC75b	Malekshahi-Siabdarvish	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Malekshahi-Siabdarvish	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC76	Chamjiyeh1	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC77	Chamjiyeh2	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC78a	Chamjiyeh3	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC79b	Chamjiyeh4	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC80a	Chamjiyeh5	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC81	Chamjiyeh6	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC82	Chamjiyeh7	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC83	Pardeh	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Pardeh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC84a	Chonan1-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC85	Chonan2-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC86	Chonan3-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC87	Chonan4-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC88	Nakhchir	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Nakhchir	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC89a	Gardineh kooh	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Gardineh kooh	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC90b	Torshak	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Torshak	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.6374	46.4227	
+IC91a	Parzeytun-meymand	Iranian	Olea europaea subsp. europaea	Iran	Fars	Parzeytun-meymand	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC92	Pirzeytun-estahban	Iranian	Olea europaea subsp. europaea	Iran	Fars	Pirzeytun-estahban	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC93a	Tokhmkabki	Iranian	Olea europaea subsp. europaea	Iran	Fars	Tokhmkabki	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC94	Shiraz	Iranian	Olea europaea subsp. europaea	Iran	Fars	Shiraz	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC95b	Derak	Iranian	Olea europaea subsp. europaea	Iran	Fars	Derak	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC96	Dehghan	Iranian	Olea europaea subsp. europaea	Iran	Fars	Dehghan	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC97	Shapoor	Iranian	Olea europaea subsp. europaea	Iran	Fars	Shapoor	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC98b	Varak	Iranian	Olea europaea subsp. europaea	Iran	Fars	Varak	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	29.5918	52.5837	
+IC99b	Minoodasht1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC100b	Ordib	Iranian	Olea europaea subsp. europaea	Iran	Khoor va Biabanak	Ordib	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	33.7745	55.0835	
+IC123	CTO50	Iranian	Olea europaea subsp. europaea	Iran	Golestan	CTO	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC132	Manaki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	Iran_Olive_WGS	Pending_submission		Iran_Project	39.0742	21.8243	
+IC140a	Farshbaf1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Farshbaf	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC141	Meidan	Iranian	Olea europaea subsp. europaea	Iran	Iran_Collection_Control	Meidan	Locality	Iran_Olive_WGS	Pending_submission		Iran_Project	NA	NA	
+IC144b	Gal Sensitive	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Sensitive	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC145	Gal Sensitive	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Sensitive	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC146	Gal Tolerant	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Tolerant	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC147	Gal Tolerant	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Tolerant	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+IC150b	Torang	Outgroup_Cuspidata	Olea europaea subsp. cuspidata	Iran	Iran	Iran	NA	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+CI4	Mari	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Mari	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+CT1	CTO1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	CTO	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+DEZ	Dezful	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Dezful	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	31.3203	48.6693	
+G2A	Shenge	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Shenge	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	
+G3A	Zard	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Zard	Check_Genotype_Name	Iran_Olive_WGS	Pending_submission		Iran_Project	37.2898	55.1376	

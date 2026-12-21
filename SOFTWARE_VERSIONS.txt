@@ -1,0 +1,10 @@
+Pipeline Software Versions (Frozen 215 Olive Organelle Dataset)
+===============================================================
+- fastp: 1.4.0
+- bwa-mem2: 2.2.1
+- samtools: 1.21 / 1.25
+- bcftools: (olive_cp conda environment)
+- BLAST+ (blastn): (olive_cp conda environment)
+- IQ-TREE: 3.1.4
+- R: pegas 1.4, ape
+- Python: 3 (matplotlib, numpy, scipy, networkx, openpyxl)
