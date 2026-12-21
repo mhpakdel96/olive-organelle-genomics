@@ -25,7 +25,7 @@
 
 <br />
 
-<img src="assets/graphical_abstract.png" alt="Graphical Abstract: Comparative Organelle Genomics of 215 Olive Accessions" width="100%" />
+<img src="graphical_abstract.png" alt="Graphical Abstract: Comparative Organelle Genomics of 215 Olive Accessions" width="100%" />
 
 </div>
 
