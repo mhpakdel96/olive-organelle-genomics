@@ -15,7 +15,7 @@ EU13	Wild 04	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Sp
 EU14	Royal	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360359	SRR9860504	International_SRA	40.4637	-3.7492	
 EU15	Wild03	Mediterranean_Wild	Olea europaea subsp. europaea var. sylvestris	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360355	SRR9860505	International_SRA	40.4637	-3.7492	
 EU16	Llumeta	Mediterranean_Cultivated	Olea europaea subsp. europaea	Spain	Spain	Spain	NA	PRJNA556567	SAMN12360341	SRR9860506	International_SRA	40.4637	-3.7492	
-EU17	Barnea	Mediterranean_Cultivated	Olea europaea subsp. europaea	Israel	Israel	Israel	NA	PRJNA556567	SAMN12360342	SRR9860507	International_SRA	31.0461	34.8516	
+EU17	Barnea	Mediterranean_Cultivated	Olea europaea subsp. europaea	Palestine	Palestine	Palestine	NA	PRJNA556567	SAMN12360342	SRR9860507	International_SRA	31.0461	34.8516	
 EU18	Majhol-1013	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12179958	SRR9860508	International_SRA	34.8021	38.9968	
 EU19	Mastoidis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA556567	SAMN12360310	SRR9860509	International_SRA	39.0742	21.8243	
 EU20	Abbadi Abou Gabra-842	Mediterranean_Cultivated	Olea europaea subsp. europaea	Syria	Syria	Syria	NA	PRJNA556567	SAMN12360311	SRR9860510	International_SRA	34.8021	38.9968	
@@ -108,110 +108,110 @@ EU111	Vasilikada	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	G
 EU112	Kalamon	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401906	SRR17024195	International_SRA	39.0742	21.8243	
 EU113	Konservolia Amfissis	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401905	SRR17024196	International_SRA	39.0742	21.8243	
 EU114	Adramytini	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA782823	SAMN23401895	SRR17024198	International_SRA	39.0742	21.8243	
-IC1	Sepid dasht	Iranian	Olea europaea subsp. europaea	Iran	Lorestan	Sepid dasht	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.4878	48.3558	
-IC2	Chamsangar	Iranian	Olea europaea subsp. europaea	Iran	Lorestan	Chamsangar	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.4878	48.3558	
-IC3	Ketfe goushe	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Ketfe goushe	Locality	PRJNA1542630	Pending_submission		Iran_Project	31.3203	48.6693	
-IC4b	Avend	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Avend	Locality	PRJNA1542630	Pending_submission		Iran_Project	31.3203	48.6693	
-IC5	Chele nesa'a	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Chele nesa'a	Locality	PRJNA1542630	Pending_submission		Iran_Project	31.3203	48.6693	
-IC6a	Mavi 1	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	PRJNA1542630	Pending_submission		Iran_Project	31.3203	48.6693	
-IC7	Mavi 2	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	PRJNA1542630	Pending_submission		Iran_Project	31.3203	48.6693	
-IC8	Mavi 3	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	PRJNA1542630	Pending_submission		Iran_Project	31.3203	48.6693	
-IC9b	Fosoon	Iranian	Olea europaea subsp. europaea	Iran	South Khorasan	Fosoon	Locality	PRJNA1542630	Pending_submission		Iran_Project	32.8663	59.2211	
-IC10a	Minoudasht 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC11	Minoudasht 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC12	Livan	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Livan	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC13	Lemesk	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Lemesk	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC14	Uzineh 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC15b	Uzineh 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC16	Uzineh 4	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC17	Uzineh 5	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC18	Nasr abad 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Nasrabad	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC19	Ghazanghaye 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC20	Ghazanghaye 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC21b	Ghazanghaye 6	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC22	Ghazanghaye 7	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC23	Ghazanghaye 8	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC24b	Azadshahr 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC25	Azadshahr 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC26	Azadshahr 5	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC27	Mondan2	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Mondan	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC28	Mondan3	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Mondan	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC29	Delibayar1	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Delibayar	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC30	Delibayar4	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Delibayar	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC31b	Savari	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Savari	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC32a	PoleBreemk5	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	PoleBreemk	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC33	TangeTamoradik6	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Tangtamoradi	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC34a	TangTamoradi114493	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Tangtamoradi	Locality	PRJNA1542630	Pending_submission		Iran_Project	30.6509	51.6053	
-IC36	Kheirak-jonoobi	Iranian	Olea europaea subsp. europaea	Iran	Bushehr	Kheirak-jonoobi	Locality	PRJNA1542630	Pending_submission		Iran_Project	28.9234	50.8203	
-IC37	Deh-Sefid8	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Deh-Sefid	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC38	Dalahoo	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dalahoo	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC39	Banavareh7	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Banavareh	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC40	Deh-Sefid3	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Deh-Sefid	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC41	Banavareh6	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Banavareh	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC42	Dasht-e-Direh1	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dasht-e-Direh	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC43	Dasht-e-Direh2	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dasht-e-Direh	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC44	Gilan-e-Gharb	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Gilan-e-Gharb	Locality	PRJNA1542630	Pending_submission		Iran_Project	34.3142	47.065	
-IC49a	T1	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC50b	T2	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC51	T4	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC52	T5	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC53	T6	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC54	T7	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC56b	T8	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC58a	T10	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC59a	T12	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC60	T14	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC61	T15	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC62	T16	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC63	T17	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC64	T18	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC65	T19	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC66b	T20	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC67a	T21	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC68a	T23	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC69b	T24	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission		Iran_Project	36.95	48.95	
-IC70	Amigdalolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA1542630	Pending_submission		Iran_Project	39.0742	21.8243	
-IC71b	Tabas	Iranian	Olea europaea subsp. europaea	Iran	Yazd	Tabas	Locality	PRJNA1542630	Pending_submission		Iran_Project	31.8974	54.3569	
-IC72	Bansarv3	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC73a	Bansarv2	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC74	Bansarv1	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC75b	Malekshahi-Siabdarvish	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Malekshahi-Siabdarvish	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC76	Chamjiyeh1	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC77	Chamjiyeh2	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC78a	Chamjiyeh3	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC79b	Chamjiyeh4	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC80a	Chamjiyeh5	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC81	Chamjiyeh6	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC82	Chamjiyeh7	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC83	Pardeh	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Pardeh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC84a	Chonan1-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC85	Chonan2-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC86	Chonan3-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC87	Chonan4-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC88	Nakhchir	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Nakhchir	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC89a	Gardineh kooh	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Gardineh kooh	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC90b	Torshak	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Torshak	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.6374	46.4227	
-IC91a	Parzeytun-meymand	Iranian	Olea europaea subsp. europaea	Iran	Fars	Parzeytun-meymand	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC92	Pirzeytun-estahban	Iranian	Olea europaea subsp. europaea	Iran	Fars	Pirzeytun-estahban	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC93a	Tokhmkabki	Iranian	Olea europaea subsp. europaea	Iran	Fars	Tokhmkabki	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC94	Shiraz	Iranian	Olea europaea subsp. europaea	Iran	Fars	Shiraz	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC95b	Derak	Iranian	Olea europaea subsp. europaea	Iran	Fars	Derak	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC96	Dehghan	Iranian	Olea europaea subsp. europaea	Iran	Fars	Dehghan	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC97	Shapoor	Iranian	Olea europaea subsp. europaea	Iran	Fars	Shapoor	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC98b	Varak	Iranian	Olea europaea subsp. europaea	Iran	Fars	Varak	Locality	PRJNA1542630	Pending_submission		Iran_Project	29.5918	52.5837	
-IC99b	Minoodasht1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC100b	Ordib	Iranian	Olea europaea subsp. europaea	Iran	Khoor va Biabanak	Ordib	Locality	PRJNA1542630	Pending_submission		Iran_Project	33.7745	55.0835	
-IC123	CTO50	Iranian	Olea europaea subsp. europaea	Iran	Golestan	CTO	Check_Genotype_Name	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC132	Manaki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA1542630	Pending_submission		Iran_Project	39.0742	21.8243	
-IC140a	Farshbaf1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Farshbaf	Check_Genotype_Name	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC141	Meidan	Iranian	Olea europaea subsp. europaea	Iran	Iran_Collection_Control	Meidan	Locality	PRJNA1542630	Pending_submission		Iran_Project	NA	NA	
-IC144b	Gal Sensitive	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Sensitive	Check_Genotype_Name	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC145	Gal Sensitive	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Sensitive	Check_Genotype_Name	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC146	Gal Tolerant	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Tolerant	Check_Genotype_Name	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC147	Gal Tolerant	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal Tolerant	Check_Genotype_Name	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-IC150b	Torang	Outgroup_Cuspidata	Olea europaea subsp. cuspidata	Iran	Iran	Iran	NA	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-CI4	Mari	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Mari	Check_Genotype_Name	PRJNA1542632	Pending_submission		Iran_Project	37.2898	55.1376	
-CT1	CTO1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	CTO	Check_Genotype_Name	PRJNA1542630	Pending_submission		Iran_Project	37.2898	55.1376	
-DEZ	Dezful	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Dezful	Check_Genotype_Name	PRJNA1542632	Pending_submission		Iran_Project	31.3203	48.6693	
-G2A	Shenge	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Shenge	Check_Genotype_Name	PRJNA1542632	Pending_submission		Iran_Project	37.2898	55.1376	
-G3A	Zard	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Zard	Check_Genotype_Name	PRJNA1542632	Pending_submission		Iran_Project	37.2898	55.1376	
+IC1	Sepid dasht	Iranian	Olea europaea subsp. europaea	Iran	Lorestan	Sepid dasht	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.4878	48.3558	
+IC2	Chamsangar	Iranian	Olea europaea subsp. europaea	Iran	Lorestan	Chamsangar	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.4878	48.3558	
+IC3	Ketfe goushe	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Ketfe goushe	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	31.3203	48.6693	
+IC4b	Avend	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Avend	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	31.3203	48.6693	
+IC5	Chele nesa'a	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Chele nesa'a	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	31.3203	48.6693	
+IC6a	Mavi 1	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	31.3203	48.6693	
+IC7	Mavi 2	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	31.3203	48.6693	
+IC8	Mavi 3	Iranian	Olea europaea subsp. europaea	Iran	Khuzestan	Mavi	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	31.3203	48.6693	
+IC9b	Fosoon	Iranian	Olea europaea subsp. europaea	Iran	South Khorasan	Fosoon	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	32.8663	59.2211	
+IC10a	Minoudasht 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC11	Minoudasht 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC12	Livan	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Livan	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC13	Lemesk	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Lemesk	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC14	Uzineh 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC15b	Uzineh 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC16	Uzineh 4	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC17	Uzineh 5	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Uzineh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC18	Nasr abad 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Nasrabad	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC19	Ghazanghaye 1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC20	Ghazanghaye 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC21b	Ghazanghaye 6	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC22	Ghazanghaye 7	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC23	Ghazanghaye 8	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Ghazanghaye	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC24b	Azadshahr 2	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC25	Azadshahr 3	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC26	Azadshahr 5	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Azadshahr	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC27	Mondan2	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Mondan	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC28	Mondan3	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Mondan	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC29	Delibayar1	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Delibayar	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC30	Delibayar4	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Delibayar	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC31b	Savari	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Savari	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC32a	PoleBreemk5	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	PoleBreemk	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC33	TangeTamoradik6	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Tangtamoradi	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC34a	TangTamoradi114493	Iranian	Olea europaea subsp. europaea	Iran	Kohgiluyeh	Tangtamoradi	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	30.6509	51.6053	
+IC36	Kheirak-jonoobi	Iranian	Olea europaea subsp. europaea	Iran	Bushehr	Kheirak-jonoobi	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	28.9234	50.8203	
+IC37	Deh-Sefid8	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Deh-Sefid	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC38	Dalahoo	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dalahoo	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC39	Banavareh7	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Banavareh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC40	Deh-Sefid3	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Deh-Sefid	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC41	Banavareh6	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Banavareh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC42	Dasht-e-Direh1	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dasht-e-Direh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC43	Dasht-e-Direh2	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Dasht-e-Direh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC44	Gilan-e-Gharb	Iranian	Olea europaea subsp. europaea	Iran	Kermanshah	Gilan-e-Gharb	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	34.3142	47.065	
+IC49a	T1	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC50b	T2	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC51	T4	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC52	T5	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC53	T6	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC54	T7	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC56b	T8	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC58a	T10	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC59a	T12	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC60	T14	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC61	T15	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC62	T16	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC63	T17	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC64	T18	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC65	T19	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC66b	T20	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC67a	T21	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC68a	T23	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC69b	T24	Iranian	Olea europaea subsp. europaea	Iran	Tarom	Tarom	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	36.95	48.95	
+IC70	Amigdalolia	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	39.0742	21.8243	
+IC71b	Tabas	Iranian	Olea europaea subsp. europaea	Iran	Yazd	Tabas	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	31.8974	54.3569	
+IC72	Bansarv3	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC73a	Bansarv2	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC74	Bansarv1	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Bansarv	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC75b	Malekshahi-Siabdarvish	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Malekshahi-Siabdarvish	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC76	Chamjiyeh1	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC77	Chamjiyeh2	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC78a	Chamjiyeh3	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC79b	Chamjiyeh4	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC80a	Chamjiyeh5	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC81	Chamjiyeh6	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC82	Chamjiyeh7	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chamjiyeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC83	Pardeh	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Pardeh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC84a	Chonan1-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC85	Chonan2-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC86	Chonan3-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC87	Chonan4-chovar	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Chonan-chovar	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC88	Nakhchir	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Nakhchir	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC89a	Gardineh kooh	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Gardineh kooh	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC90b	Torshak	Iranian	Olea europaea subsp. europaea	Iran	Ilam	Torshak	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.6374	46.4227	
+IC91a	Parzeytun-meymand	Iranian	Olea europaea subsp. europaea	Iran	Fars	Parzeytun-meymand	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC92	Pirzeytun-estahban	Iranian	Olea europaea subsp. europaea	Iran	Fars	Pirzeytun-estahban	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC93a	Tokhmkabki	Iranian	Olea europaea subsp. europaea	Iran	Fars	Tokhmkabki	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC94	Shiraz	Iranian	Olea europaea subsp. europaea	Iran	Fars	Shiraz	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC95b	Derak	Iranian	Olea europaea subsp. europaea	Iran	Fars	Derak	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC96	Dehghan	Iranian	Olea europaea subsp. europaea	Iran	Fars	Dehghan	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC97	Shapoor	Iranian	Olea europaea subsp. europaea	Iran	Fars	Shapoor	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC98b	Varak	Iranian	Olea europaea subsp. europaea	Iran	Fars	Varak	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	29.5918	52.5837	
+IC99b	Minoodasht1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Minoodasht	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC100b	Ordib	Iranian	Olea europaea subsp. europaea	Iran	Khoor va Biabanak	Ordib	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	33.7745	55.0835	
+IC123	CTO50	Iranian	Olea europaea subsp. europaea	Iran	Golestan	CTO	Check_Genotype_Name	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC132	Manaki	Mediterranean_Cultivated	Olea europaea subsp. europaea	Greece	Greece	Greece	NA	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	39.0742	21.8243	
+IC140a	Farshbaf1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Farshbaf	Check_Genotype_Name	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+IC141	Meidan	Iranian	Olea europaea subsp. europaea	Iran	Iran_Collection_Control	Meidan	Locality	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	NA	NA	
+IC144b	Gal Sensitive	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal	Check_Genotype_Name	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	Collected in Golestan (exact locality unrecorded); genotype name, excluded from locality-name-only AMOVA
+IC145	Gal Sensitive	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal	Check_Genotype_Name	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	Collected in Golestan (exact locality unrecorded); genotype name, excluded from locality-name-only AMOVA
+IC146	Gal Tolerant	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal	Check_Genotype_Name	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	Collected in Golestan (exact locality unrecorded); genotype name, excluded from locality-name-only AMOVA
+IC147	Gal Tolerant	Iranian	Olea europaea subsp. europaea	Iran	Golestan	Gal	Check_Genotype_Name	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	Collected in Golestan (exact locality unrecorded); genotype name, excluded from locality-name-only AMOVA
+IC150b	Torang	Outgroup_Cuspidata	Olea europaea subsp. cuspidata	Iran	Iran	Iran	NA	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+CI4	Mari	Iranian	Olea europaea subsp. europaea	Iran	Not recorded (Tehran cultivar collection)	Not recorded (Tehran cultivar collection)	Cultivar/Genotype_name	PRJNA1542632	Pending_submission	Pending_release	Iran_Project	NA	NA	Commercial cultivar from Tehran cultivar collection (PRJNA1542632); excluded from within-Iran province tests
+CT1	CTO1	Iranian	Olea europaea subsp. europaea	Iran	Golestan	CTO	Check_Genotype_Name	PRJNA1542630	Pending_submission	Pending_release	Iran_Project	37.2898	55.1376	
+DEZ	Dezful	Iranian	Olea europaea subsp. europaea	Iran	Not recorded (Tehran cultivar collection)	Not recorded (Tehran cultivar collection)	Cultivar/Genotype_name	PRJNA1542632	Pending_submission	Pending_release	Iran_Project	NA	NA	Commercial cultivar from Tehran cultivar collection (PRJNA1542632); excluded from within-Iran province tests
+G2A	Shenge	Iranian	Olea europaea subsp. europaea	Iran	Not recorded (Tehran cultivar collection)	Not recorded (Tehran cultivar collection)	Cultivar/Genotype_name	PRJNA1542632	Pending_submission	Pending_release	Iran_Project	NA	NA	Commercial cultivar from Tehran cultivar collection (PRJNA1542632); excluded from within-Iran province tests
+G3A	Zard	Iranian	Olea europaea subsp. europaea	Iran	Not recorded (Tehran cultivar collection)	Not recorded (Tehran cultivar collection)	Cultivar/Genotype_name	PRJNA1542632	Pending_submission	Pending_release	Iran_Project	NA	NA	Commercial cultivar from Tehran cultivar collection (PRJNA1542632); excluded from within-Iran province tests
